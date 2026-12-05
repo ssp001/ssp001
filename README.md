@@ -113,27 +113,6 @@ alt="What I have built" />
 ## 🚀 Featured Projects
 
 
-<!-- ANIMATED PROJECT SHOWCASE -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=800&lines=AI+Agents+%26+MCP+Integrations;Cloud+Backend+%26+AWS+Infrastructure;RAG+%26+Document+Intelligence;Asynchronous+Processing+Systems;AI-Powered+Applications" />
-</p>
-
-<!-- PROJECT CATEGORY BADGES -->
-<p align="center">
-  <img src="https://img.shields.io/badge/AI-Agents-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-Systems-00A6A6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AWS-Cloud-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/MCP-Integrations-7B61FF?style=for-the-badge" />
-</p>
-
-<!-- PROJECT FLOW ANIMATION -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2200&pause=800&color=00F7FF&center=true&vCenter=true&width=850&lines=User+Request+%E2%86%92+FastAPI+Backend;Backend+%E2%86%92+AI+Agent+%E2%86%92+LLM;PDF+%E2%86%92+Chunking+%E2%86%92+Embeddings+%E2%86%92+RAG;API+Gateway+%E2%86%92+Lambda+%E2%86%92+S3;SQS+%E2%86%92+Asynchronous+Processing" />
-</p>
-
-
 ### 1. Nexsus — AI Backend & Cloud Platform
 
 **Technologies:** Python · AWS · Terraform · Lambda · API Gateway · Cognito · S3 · DynamoDB
