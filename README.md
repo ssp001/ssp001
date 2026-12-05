@@ -1,7 +1,12 @@
 <!-- PROFILE HEADER -->
 ![logo](img/github-backimage.jpeg) 
 <div align="center">
+
 Hi, I'm Shovan Saha 👋
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=900&color=36BCF7&center=true&vCenter=true&width=750&lines=Building+Intelligent+AI+Systems;Designing+Scalable+Backend+Architectures;Exploring+Cloud+%26+DevOps;Learning+System+Design;Turning+Ideas+Into+Production+Software" />
+</p>
 
 ### AI + Backend Developer | Cloud & DevOps Enthusiast
 
@@ -34,6 +39,34 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
 - 📚 Continuously learning backend engineering, cloud infrastructure, and applied AI.
 
 ---
+
+<h2>💻 Developer Terminal</h2>
+
+```bash
+$ whoami
+Shovan Saha
+
+$ role
+AI + Backend Developer
+
+$ current_focus
+FastAPI | AWS | Docker | System Design
+
+$ exploring
+Agentic AI | Distributed Systems | Terraform
+
+$ mission
+Build scalable intelligent systems 🚀
+
+
+## 6. Animated project showcase heading
+
+**Where:** Immediately before your existing `Featured Projects` section.
+
+```html
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=My+Featured+Projects;Ideas+Into+Engineering+Solutions;Building+Something+Useful+Every+Day" />
+</p>
 
 ## 🛠️ Technical Skills
 
@@ -75,6 +108,10 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,aws,docker,terraform,linux,git,github,postgres,redis,kafka&perline=6" />
+</p>
 
 ---
 
@@ -211,6 +248,12 @@ Diploma in Computer Science and Technology
 
 </div>
 
+<h2 align="center">📈 My Coding Activity</h2>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ssp001&theme=tokyo-night&hide_border=true&area=true" />
+</p>
+
 ### 🐍 My Contribution Graph
 
 <p align="center">
@@ -235,6 +278,16 @@ Diploma in Computer Science and Technology
 - Distributed systems and asynchronous processing.
 
 ---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:243B55,100:141E30&height=150&section=footer&animation=twinkling"/>
+</p>
+
+<h3 align="center">🚀 BUILD • LEARN • ENGINEER • DEPLOY</h3>
+
+<p align="center">
+  <i>"Great software is built one commit at a time."</i>
+</p>
 
 ## 🤝 Let's Connect
 
