@@ -203,10 +203,6 @@ Diploma in Computer Science and Technology
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ssp001&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ssp001&layout=compact&theme=tokyonight&hide_border=true"/>
-
 <img src="https://streak-stats.demolab.com?user=ssp001&theme=tokyonight&hide_border=true"/>
 
 </div>
