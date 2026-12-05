@@ -1,7 +1,7 @@
 <!-- PROFILE HEADER -->
 ![logo](img/github-backimage.jpeg) 
 <div align="center">
-# Hi, I'm Shovan Saha 👋
+Hi, I'm Shovan Saha 👋
 
 ### AI + Backend Developer | Cloud & DevOps Enthusiast
 
