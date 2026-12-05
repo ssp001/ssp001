@@ -267,31 +267,6 @@ Diploma in Computer Science and Technology
 
 </div>
 
-
-<h2 align="center">🐟 My Coding Activity — Keep Moving Forward</h2>
-
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Every+commit+creates+a+ripple;Learning+%E2%86%92+Building+%E2%86%92+Improving;Keep+coding.+Keep+growing."
-    alt="Coding activity animation"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://ghchart.rshah.org/36BCF7/ssp001"
-    alt="GitHub contribution river"
-    width="100%"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=ssp001&theme=tokyonight&hide_border=true"
-    alt="GitHub contribution streak"
-  />
-</p>
-
 ### 🐍 My Contribution Graph
 
 <p align="center">
