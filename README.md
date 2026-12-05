@@ -124,10 +124,12 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
 <h2 align="center">🚀 My Projects in Motion</h2>
 
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2200&pause=900&color=36BCF7&center=true&vCenter=true&width=850&height=300&lines=01.+Nexsus+%7C+AI+Backend+%26+AWS;02.+RAG-6+%7C+Document+Intelligence;03.+Study-Duo+%7C+AI+Learning+Platform;04.+OCR+Agent+%7C+Intelligent+Extraction;05.+AI+Video+Generation+%7C+AWS+%26+SQS;06.+PC+Builder+%7C+AI+%26+MCP;07.+AWS+Authentication+%7C+JWT+%26+Cognito;08.+Medical+AI+Chatbot+%7C+RAG+%26+LLMs"
-    alt="Animated project showcase"
-  />
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=20&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&repeat=true&width=900&height=60&lines=Nexsus+-+AI+Backend+%26+AWS;RAG-6+-+Document+Intelligence;Study-Duo+-+AI+Learning+Platform;OCR+Agent+-+Intelligent+Extraction;AI+Video+Generation+-+AWS+%26+SQS;PC+Builder+-+AI+%26+MCP;AWS+Authentication+-+JWT+%26+Cognito;Medical+AI+Chatbot+-+RAG+%26+LLMs"
+      alt="Animated project showcase"
+    />
+  </a>
 </p>
 
 <p align="center">
