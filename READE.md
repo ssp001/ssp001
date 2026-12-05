@@ -1,0 +1,247 @@
+![logo](img/github-backimage.jpeg) 
+<!-- PROFILE HEADER -->
+<div align="center">
+# Hi, I'm Shovan Saha 👋
+
+### AI + Backend Developer | Cloud & DevOps Enthusiast
+
+Building intelligent applications, scalable backend systems, and cloud-native solutions.
+
+[![GitHub](https://img.shields.io/badge/GitHub-ssp001-181717?style=for-the-badge&logo=github)](https://github.com/ssp001)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shovan_Saha-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/shovan-saha)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shovansaha70@gmail.com)
+
+![Profile Views](https://komarev.com/ghpvc/?username=ssp001&style=flat-square&color=blue)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm an **AI + Backend Developer** from West Bengal, India, focused on building AI-powered applications and scalable backend systems.
+
+- 🎓 Pursuing B.Tech in Computer Science at JIS College of Engineering.
+- 💻 Diploma in Computer Science and Technology from JIS School of Polytechnic.
+- 🤖 Interested in AI application development, RAG systems, and intelligent agents.
+- ☁️ Working with AWS cloud services and Terraform for infrastructure automation.
+- ⚙️ Building backend APIs and asynchronous, event-driven architectures.
+- 🚀 Interested in system design, distributed systems, and scalable software architecture.
+- 📚 Continuously learning backend engineering, cloud infrastructure, and applied AI.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+
+### Backend Development
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
+![HTTPX](https://img.shields.io/badge/HTTPX-333333?style=for-the-badge)
+
+### AI & Machine Learning
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6B46C1?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-00599C?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge)
+
+### Cloud & DevOps
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+### AWS Services
+`Lambda` · `API Gateway` · `Cognito` · `S3` · `DynamoDB` · `SQS` · `IAM` · `CloudWatch`
+
+### Databases & Messaging
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+### Monitoring & Tools
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Nexsus — AI Backend & Cloud Platform
+
+**Technologies:** Python · AWS · Terraform · Lambda · API Gateway · Cognito · S3 · DynamoDB
+
+- Designed a cloud-based backend architecture using AWS services.
+- Implemented Cognito authentication and JWT-based API authorization.
+- Configured API Gateway authorizers for authenticated user identity.
+- Provisioned infrastructure using Terraform.
+- Designed API-driven AI processing, file storage, and asynchronous workflows.
+
+🔗 [View Repository](https://github.com/ssp001/Nexsus)
+
+### 2. AI Document RAG System — RAG-6
+
+**Technologies:** Python · FastAPI · LangChain · LangGraph · Hugging Face · Qdrant · FAISS
+
+- Built a document ingestion and retrieval pipeline.
+- Implemented PDF processing, chunking, and embedding generation.
+- Integrated vector search for semantic document retrieval.
+- Used LangGraph to orchestrate multi-step workflows.
+- Built backend APIs for document-based question answering.
+
+🔗 [View Repository](https://github.com/ssp001/rag-6)
+
+### 3. Study-Duo — AI Learning Platform
+
+**Technologies:** Python · FastAPI · AI Agents · MCP · Hugging Face
+
+- AI-powered learning assistant project.
+- Designed separate student and teacher workflows.
+- Explored MCP-based agent communication and AI integration.
+
+🔗 [View Repository](https://github.com/ssp001/STUDY-DUO)
+
+### 4. OCR Agent
+
+**Technologies:** Python · AI Agents · OCR · Backend Development
+
+- OCR-focused AI agent project.
+- Explores document text extraction and AI-powered processing.
+
+🔗 [View Repository](https://github.com/ssp001/OCR-Agent-version-0.1.0)
+
+### 5. AI Video Generation Backend
+
+**Technologies:** Python · AWS · S3 · SQS · Lambda · Hugging Face · Streamlit
+
+- Designed an asynchronous video-generation workflow.
+- Structured the workflow around preview, approval, queueing, and generation.
+- Used SQS for asynchronous job processing.
+- Used presigned S3 URLs for secure file access.
+
+🔗 [View Repository](https://github.com/ssp001/vidieo_genaration)
+
+### 6. PC Builder — AI-Powered PC Recommendation
+
+**Technologies:** Python · FastAPI · AI Agents · Groq · MCP
+
+- AI-assisted PC component recommendation project.
+- Generates component suggestions based on user requirements.
+- Explores MCP-based shopping integration and structured responses.
+
+🔗 [View Repository](https://github.com/ssp001/pc_bulider)
+
+### 7. AWS Authentication
+
+**Technologies:** AWS Cognito · API Gateway · JWT · Python
+
+- Explored authentication using AWS Cognito.
+- Integrated API Gateway authorization.
+- Worked with JWT-based identity verification.
+
+🔗 [View Repository](https://github.com/ssp001/authentication-test-using-aws-cloud)
+
+### 8. Medical AI Chatbot
+
+**Technologies:** Python · FastAPI · LangChain · RAG · Streamlit · Hugging Face
+
+- Built a medical-domain chatbot using RAG and LLMs.
+- Developed a Streamlit interface backed by FastAPI.
+- Implemented document retrieval and conversation state handling.
+
+---
+
+## 🧪 Other Projects & Experiments
+
+I also work on smaller experiments, prototypes, and machine learning projects.
+
+| Project | Repository |
+|---|---|
+| AI Agent | [AI-Agent](https://github.com/ssp001/AI-Agent-v0.1) |
+| Machine Learning Model | [ml_model_1](https://github.com/ssp001/ml_model_1) |
+| Student Performance Predictor | [Repository](https://github.com/ssp001/student-perfomance-predictor) |
+| Obesity Prediction Form | [Repository](https://github.com/ssp001/Obesity-prediction-form) |
+| OCR Agent Demo | [Repository](https://github.com/ssp001/test-3-OCR-Agent-Demo) |
+| OCR Agent Test | [Repository](https://github.com/ssp001/test-1) |
+
+---
+
+## 💼 Experience
+
+**Machine Learning Intern**
+
+- Worked on machine learning fundamentals.
+- Built and trained a machine learning model.
+- Covered data preparation, model training, and evaluation.
+
+---
+
+## 🎓 Education
+
+**JIS College of Engineering**
+
+B.Tech in Computer Science  
+Expected Graduation: 2029
+
+**JIS School of Polytechnic**
+
+Diploma in Computer Science and Technology  
+2023 – 2026
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ssp001&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ssp001&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img src="https://streak-stats.demolab.com?user=ssp001&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🌱 Currently Focusing On
+
+- Advanced Backend Engineering with Python and FastAPI.
+- Low-Level Design (LLD) and High-Level Design (HLD).
+- AWS Cloud Architecture and Terraform.
+- Docker, CI/CD, and deployment automation.
+- RAG, MCP, and Agentic AI architectures.
+- Distributed systems and asynchronous processing.
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+📧 **Email:** [shovansaha70@gmail.com](mailto:shovansaha70@gmail.com)
+
+💼 **LinkedIn:** [Shovan Saha](https://linkedin.com/in/shovan-saha)
+
+🐙 **GitHub:** [@ssp001](https://github.com/ssp001)
+
+</div>
+
+---
+
+<div align="center">
+
+### "Building. Learning. Engineering."
+
+⭐ Thanks for visiting my profile!
+
+</div>
