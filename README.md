@@ -51,6 +51,14 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
 
 <!-- TECHNICAL SKILLS -->
 
+<h2 align="center">🛠️ Technologies & Tools</h2>
+<!-- RIGHT SIDE: DEVELOPER HIGHLIGHTS -->
+<img align="right" width="310"
+src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&pause=1200&color=36BCF7&vCenter=true&width=310&height=180&lines=What+I+Have+Built+%F0%9F%9A%80;AI+Agents+%26+MCP+Servers;RAG+%26+Document+Intelligence;FastAPI+Backend+Systems;AWS+Cloud+Infrastructure;Dockerized+Applications;Authentication+%26+REST+APIs"
+alt="What I have built" />
+
+
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=My+Featured+Projects;Ideas+Into+Engineering+Solutions;Building+Something+Useful+Every+Day" />
 </p>
