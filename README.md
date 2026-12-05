@@ -119,8 +119,6 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
 
 ### 1. Nexsus — AI Backend & Cloud Platform
 
-![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square)
-
 **Technologies:** Python · AWS · Terraform · Lambda · API Gateway · Cognito · S3 · DynamoDB
 
 - Designed a cloud-based backend architecture using AWS services.
