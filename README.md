@@ -12,9 +12,6 @@ Hi, I'm Shovan Saha 👋
 
 Building intelligent applications, scalable backend systems, and cloud-native solutions.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+AI-Powered+Applications;Backend+Developer;Cloud+%26+DevOps+Enthusiast;Exploring+Agentic+AI+%26+System+Design" />
-</p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-ssp001-181717?style=for-the-badge&logo=github)](https://github.com/ssp001)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shovan_Saha-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/shovan-saha)
@@ -48,8 +45,8 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
 </p>
 
 ---
-
 <!-- TECHNICAL SKILLS -->
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+Backend+Engineering;AI+Agents+%26+RAG+Systems;AWS+Cloud+%26+DevOps;System+Design+%26+Architecture" />
 </p>
@@ -120,65 +117,9 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2200&pause=800&color=00F7FF&center=true&vCenter=true&width=850&lines=User+Request+%E2%86%92+FastAPI+Backend;Backend+%E2%86%92+AI+Agent+%E2%86%92+LLM;PDF+%E2%86%92+Chunking+%E2%86%92+Embeddings+%E2%86%92+RAG;API+Gateway+%E2%86%92+Lambda+%E2%86%92+S3;SQS+%E2%86%92+Asynchronous+Processing" />
 </p>
 
-
-<h2 align="center">🚀 My Projects in Motion</h2>
-
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2200&pause=900&color=36BCF7&center=true&vCenter=true&width=850&height=300&lines=01.+Nexsus+%7C+AI+Backend+%26+AWS;02.+RAG-6+%7C+Document+Intelligence;03.+Study-Duo+%7C+AI+Learning+Platform;04.+OCR+Agent+%7C+Intelligent+Extraction;05.+AI+Video+Generation+%7C+AWS+%26+SQS;06.+PC+Builder+%7C+AI+%26+MCP;07.+AWS+Authentication+%7C+JWT+%26+Cognito;08.+Medical+AI+Chatbot+%7C+RAG+%26+LLMs"
-    alt="Animated project showcase"
-  />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/BUILDING-AI%20SYSTEMS-36BCF7?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/DESIGNING-BACKEND%20ARCHITECTURES-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/DEPLOYING-CLOUD%20SOLUTIONS-FF9900?style=for-the-badge" />
-</p>
-
-
-<h2 align="center">🚀 Projects I've Built</h2>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=22&duration=2000&pause=800&color=36BCF7&center=true&vCenter=true&width=850&height=60&lines=01.+Nexsus+%7C+AI+Backend+%26+AWS;02.+RAG-6+%7C+Document+Intelligence;03.+Study-Duo+%7C+AI+Learning;04.+OCR+Agent+%7C+Intelligent+Extraction;05.+AI+Video+Generation+%7C+AWS;06.+PC+Builder+%7C+AI+%26+MCP;07.+AWS+Authentication+%7C+JWT;08.+Medical+AI+Chatbot+%7C+RAG" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/01-NEXSUS-36BCF7?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/02-RAG--6-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/03-STUDY--DUO-00A67D?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/04-OCR-FF9900?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/05-VIDEO--AI-EC4899?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/06-PC--BUILDER-2496ED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/07-AWS--AUTH-FF9900?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/08-MEDICAL--AI-14B8A6?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&height=50&lines=Designing+Scalable+Backend+Systems;Building+Intelligent+AI+Applications;Engineering+Cloud+Native+Solutions;Turning+Ideas+Into+Working+Software" />
-</p>
-
----
-
-### Make the individual project headings stand out too
-
-For example, replace your Nexsus heading with:
-
-```html
-<h3 align="left">
-  <img src="https://img.shields.io/badge/01-36BCF7?style=flat-square" />
-  🚀 Nexsus — AI Backend & Cloud Platform
-</h3>
-```
-
-Use the same style for the other seven projects, changing the number and title.
-
-**Note:** GitHub README supports animated SVG images, but not true scroll-triggered animations or CSS transitions. The typing animation will play automatically when the README loads.
-
 ### 1. Nexsus — AI Backend & Cloud Platform
+
+![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square)
 
 **Technologies:** Python · AWS · Terraform · Lambda · API Gateway · Cognito · S3 · DynamoDB
 
@@ -309,29 +250,10 @@ Diploma in Computer Science and Technology
 
 </div>
 
-
-<h2 align="center">🐟 My Coding Activity — Keep Moving Forward</h2>
-
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Every+commit+creates+a+ripple;Learning+%E2%86%92+Building+%E2%86%92+Improving;Keep+coding.+Keep+growing."
-    alt="Coding activity animation"
-  />
-</p>
+<h2 align="center">📅 GitHub Contribution Calendar</h2>
 
 <p align="center">
-  <img
-    src="https://ghchart.rshah.org/36BCF7/ssp001"
-    alt="GitHub contribution river"
-    width="100%"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=ssp001&theme=tokyonight&hide_border=true"
-    alt="GitHub contribution streak"
-  />
+  <img width="100%" src="https://ghchart.rshah.org/36BCF7/ssp001" alt="GitHub Contribution Graph" />
 </p>
 
 ### 🐍 My Contribution Graph
