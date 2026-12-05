@@ -250,12 +250,6 @@ Diploma in Computer Science and Technology
 
 </div>
 
-<h2 align="center">📅 GitHub Contribution Calendar</h2>
-
-<p align="center">
-  <img width="100%" src="https://ghchart.rshah.org/36BCF7/ssp001" alt="GitHub Contribution Graph" />
-</p>
-
 ### 🐍 My Contribution Graph
 
 <p align="center">
