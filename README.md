@@ -50,17 +50,8 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
 ---
 
 <!-- TECHNICAL SKILLS -->
-
-<h2 align="center">🛠️ Technologies & Tools</h2>
-<!-- RIGHT SIDE: DEVELOPER HIGHLIGHTS -->
-<img align="right" width="310"
-src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&pause=1200&color=36BCF7&vCenter=true&width=310&height=180&lines=What+I+Have+Built+%F0%9F%9A%80;AI+Agents+%26+MCP+Servers;RAG+%26+Document+Intelligence;FastAPI+Backend+Systems;AWS+Cloud+Infrastructure;Dockerized+Applications;Authentication+%26+REST+APIs"
-alt="What I have built" />
-
-
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=My+Featured+Projects;Ideas+Into+Engineering+Solutions;Building+Something+Useful+Every+Day" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+Backend+Engineering;AI+Agents+%26+RAG+Systems;AWS+Cloud+%26+DevOps;System+Design+%26+Architecture" />
 </p>
 
 ## 🛠️ Technical Skills
@@ -112,6 +103,22 @@ alt="What I have built" />
 
 ## 🚀 Featured Projects
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=700&color=36BCF7&center=true&vCenter=true&width=850&lines=AI+Agents+%26+MCP+Integrations;Cloud+Backend+%26+AWS+Infrastructure;RAG+%26+Document+Intelligence;Asynchronous+Processing+Systems;AI-Powered+Applications" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-Agents-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-Systems-00A6A6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AWS-Cloud-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-Integrations-7B61FF?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2200&pause=800&color=00F7FF&center=true&vCenter=true&width=850&lines=User+Request+%E2%86%92+FastAPI+Backend;Backend+%E2%86%92+AI+Agent+%E2%86%92+LLM;PDF+%E2%86%92+Chunking+%E2%86%92+Embeddings+%E2%86%92+RAG;API+Gateway+%E2%86%92+Lambda+%E2%86%92+S3;SQS+%E2%86%92+Asynchronous+Processing" />
+</p>
 
 ### 1. Nexsus — AI Backend & Cloud Platform
 
@@ -247,7 +254,7 @@ Diploma in Computer Science and Technology
 <h2 align="center">📈 My Coding Activity</h2>
 
 <p align="center">
-  <img width="100%" src="https://ghchart.rshah.org/409ba5/ssp001" alt="Shovan's GitHub Contribution Graph" />
+  <img width="100%" src="https://ghchart.rshah.org/36BCF7/ssp001" alt="GitHub Contribution Graph" />
 </p>
 
 ### 🐍 My Contribution Graph
