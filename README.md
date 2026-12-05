@@ -40,35 +40,16 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
 
 ---
 
-<h2>💻 Developer Terminal</h2>
+<!-- DEVELOPER TERMINAL -->
+<h2 align="center">💻 Developer Terminal</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=%24+whoami+%E2%86%92+Shovan+Saha;%24+role+%E2%86%92+AI+%2B+Backend+Developer;%24+current_focus+%E2%86%92+FastAPI+%7C+AWS+%7C+Docker;%24+exploring+%E2%86%92+Agentic+AI+%7C+System+Design;%24+mission+%E2%86%92+Build+Scalable+Systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=%24+whoami+%E2%86%92+Shovan+Saha;%24+role+%E2%86%92+AI+%2B+Backend+Developer;%24+current_focus+%E2%86%92+FastAPI+%7C+AWS+%7C+Docker;%24+exploring+%E2%86%92+Agentic+AI+%7C+System+Design;%24+mission+%E2%86%92+Build+Scalable+Systems" alt="Developer Terminal Animation"/>
 </p>
 
-</div>
+---
 
-
-```bash
-$ whoami
-Shovan Saha
-
-$ role
-AI + Backend Developer
-
-$ current_focus
-FastAPI | AWS | Docker | System Design
-
-$ exploring
-Agentic AI | Distributed Systems | Terraform
-
-$ mission
-Build scalable intelligent systems 🚀
-
-
-## 6. Animated project showcase heading
-
-**Where:** Immediately before your existing `Featured Projects` section.
+<!-- TECHNICAL SKILLS -->
 
 ```html
 <p align="center">
