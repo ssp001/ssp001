@@ -7,6 +7,10 @@ Hi, I'm Shovan Saha 👋
 
 Building intelligent applications, scalable backend systems, and cloud-native solutions.
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+AI-Powered+Applications;Backend+Developer;Cloud+%26+DevOps+Enthusiast;Exploring+Agentic+AI+%26+System+Design" />
+</p>
+
 [![GitHub](https://img.shields.io/badge/GitHub-ssp001-181717?style=for-the-badge&logo=github)](https://github.com/ssp001)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shovan_Saha-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/shovan-saha)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shovansaha70@gmail.com)
@@ -206,6 +210,12 @@ Diploma in Computer Science and Technology
 <img src="https://streak-stats.demolab.com?user=ssp001&theme=tokyonight&hide_border=true"/>
 
 </div>
+
+### 🐍 My Contribution Graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ssp001/ssp001/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+</p>
 
 ---
 
