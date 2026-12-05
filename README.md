@@ -124,12 +124,10 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
 <h2 align="center">🚀 My Projects in Motion</h2>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=20&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&repeat=true&width=900&height=60&lines=Nexsus+-+AI+Backend+%26+AWS;RAG-6+-+Document+Intelligence;Study-Duo+-+AI+Learning+Platform;OCR+Agent+-+Intelligent+Extraction;AI+Video+Generation+-+AWS+%26+SQS;PC+Builder+-+AI+%26+MCP;AWS+Authentication+-+JWT+%26+Cognito;Medical+AI+Chatbot+-+RAG+%26+LLMs"
-      alt="Animated project showcase"
-    />
-  </a>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2200&pause=900&color=36BCF7&center=true&vCenter=true&width=850&height=300&lines=01.+Nexsus+%7C+AI+Backend+%26+AWS;02.+RAG-6+%7C+Document+Intelligence;03.+Study-Duo+%7C+AI+Learning+Platform;04.+OCR+Agent+%7C+Intelligent+Extraction;05.+AI+Video+Generation+%7C+AWS+%26+SQS;06.+PC+Builder+%7C+AI+%26+MCP;07.+AWS+Authentication+%7C+JWT+%26+Cognito;08.+Medical+AI+Chatbot+%7C+RAG+%26+LLMs"
+    alt="Animated project showcase"
+  />
 </p>
 
 <p align="center">
@@ -138,7 +136,6 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
   <img src="https://img.shields.io/badge/DEPLOYING-CLOUD%20SOLUTIONS-FF9900?style=for-the-badge" />
 </p>
 
-### 1. Nexsus — AI Backend & Cloud Platform
 
 <h2 align="center">🚀 Projects I've Built</h2>
 
@@ -180,6 +177,8 @@ For example, replace your Nexsus heading with:
 Use the same style for the other seven projects, changing the number and title.
 
 **Note:** GitHub README supports animated SVG images, but not true scroll-triggered animations or CSS transitions. The typing animation will play automatically when the README loads.
+
+### 1. Nexsus — AI Backend & Cloud Platform
 
 **Technologies:** Python · AWS · Terraform · Lambda · API Gateway · Cognito · S3 · DynamoDB
 
@@ -309,6 +308,31 @@ Diploma in Computer Science and Technology
 <img src="https://streak-stats.demolab.com?user=ssp001&theme=tokyonight&hide_border=true"/>
 
 </div>
+
+
+<h2 align="center">🐟 My Coding Activity — Keep Moving Forward</h2>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Every+commit+creates+a+ripple;Learning+%E2%86%92+Building+%E2%86%92+Improving;Keep+coding.+Keep+growing."
+    alt="Coding activity animation"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://ghchart.rshah.org/36BCF7/ssp001"
+    alt="GitHub contribution river"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=ssp001&theme=tokyonight&hide_border=true"
+    alt="GitHub contribution streak"
+  />
+</p>
 
 ### 🐍 My Contribution Graph
 
