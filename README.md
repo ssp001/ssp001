@@ -238,7 +238,7 @@ Diploma in Computer Science and Technology
 <h2 align="center">📈 My Coding Activity</h2>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ssp001&theme=tokyo-night&hide_border=true&area=true" />
+  <img width="100%" src="https://ghchart.rshah.org/409ba5/ssp001" alt="Shovan's GitHub Contribution Graph" />
 </p>
 
 ### 🐍 My Contribution Graph
