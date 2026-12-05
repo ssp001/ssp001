@@ -117,7 +117,10 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2200&pause=800&color=00F7FF&center=true&vCenter=true&width=850&lines=User+Request+%E2%86%92+FastAPI+Backend;Backend+%E2%86%92+AI+Agent+%E2%86%92+LLM;PDF+%E2%86%92+Chunking+%E2%86%92+Embeddings+%E2%86%92+RAG;API+Gateway+%E2%86%92+Lambda+%E2%86%92+S3;SQS+%E2%86%92+Asynchronous+Processing" />
 </p>
 
-### 1. Nexsus — AI Backend & Cloud Platform
+<h3>
+  🚀 1. Nexsus — AI Backend & Cloud Platform
+  <img align="right" width="90" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
+</h3>
 
 **Technologies:** Python · AWS · Terraform · Lambda · API Gateway · Cognito · S3 · DynamoDB
 
@@ -129,7 +132,10 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
 
 🔗 [View Repository](https://github.com/ssp001/Nexsus)
 
-### 2. AI Document RAG System — RAG-6
+<h3>
+  🤖 2. AI Document RAG System — RAG-6
+  <img align="right" width="90" src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" />
+</h3>
 
 **Technologies:** Python · FastAPI · LangChain · LangGraph · Hugging Face · Qdrant · FAISS
 
@@ -140,8 +146,10 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
 - Built backend APIs for document-based question answering.
 
 🔗 [View Repository](https://github.com/ssp001/rag-6)
-
-### 3. Study-Duo — AI Learning Platform
+<h3>
+  📚 3. Study-Duo — AI Learning Platform
+  <img align="right" width="90" src="https://media.giphy.com/media/l0HlNaQ6gWfllcjDO/giphy.gif" />
+</h3>
 
 **Technologies:** Python · FastAPI · AI Agents · MCP · Hugging Face
 
@@ -151,7 +159,10 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
 
 🔗 [View Repository](https://github.com/ssp001/STUDY-DUO)
 
-### 4. OCR Agent
+<h3>
+  🔍 4. OCR Agent
+  <img align="right" width="90" src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" />
+</h3>
 
 **Technologies:** Python · AI Agents · OCR · Backend Development
 
@@ -160,7 +171,10 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
 
 🔗 [View Repository](https://github.com/ssp001/OCR-Agent-version-0.1.0)
 
-### 5. AI Video Generation Backend
+<h3>
+  🎬 5. AI Video Generation Backend
+  <img align="right" width="90" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" />
+</h3>
 
 **Technologies:** Python · AWS · S3 · SQS · Lambda · Hugging Face · Streamlit
 
@@ -171,7 +185,10 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
 
 🔗 [View Repository](https://github.com/ssp001/vidieo_genaration)
 
-### 6. PC Builder — AI-Powered PC Recommendation
+<h3>
+  🖥️ 6. PC Builder — AI-Powered PC Recommendation
+  <img align="right" width="90" src="https://media.giphy.com/media/1GEATImIxEXVR79Dhk/giphy.gif" />
+</h3>
 
 **Technologies:** Python · FastAPI · AI Agents · Groq · MCP
 
@@ -181,7 +198,10 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
 
 🔗 [View Repository](https://github.com/ssp001/pc_bulider)
 
-### 7. AWS Authentication
+<h3>
+  ☁️ 7. AWS Authentication
+  <img align="right" width="90" src="https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif" />
+</h3>
 
 **Technologies:** AWS Cognito · API Gateway · JWT · Python
 
@@ -191,7 +211,10 @@ I'm an **AI + Backend Developer** from West Bengal, India, focused on building A
 
 🔗 [View Repository](https://github.com/ssp001/authentication-test-using-aws-cloud)
 
-### 8. Medical AI Chatbot
+<h3>
+  🧬 8. Medical AI Chatbot
+  <img align="right" width="90" src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" />
+</h3>
 
 **Technologies:** Python · FastAPI · LangChain · RAG · Streamlit · Hugging Face
 
